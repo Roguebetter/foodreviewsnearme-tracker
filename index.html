@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FoodReviewsNearMe Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="wrap">
+    <h1>FoodReviewsNearMe Tracker</h1>
+    <p class="sub">Search, filter, and explore every reviewed spot.</p>
+
+    <div id="stats" class="stats"></div>
+
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search restaurant or city..." />
+      <select id="status">
+        <option value="">All statuses</option>
+        <option value="✔ Verified">✔ Verified</option>
+        <option value="~ Estimated">~ Estimated</option>
+        <option value="⚠ Needs confirmation">⚠ Needs confirmation</option>
+      </select>
+      <select id="sort">
+        <option value="date_desc">Newest first</option>
+        <option value="rating_desc">Highest rating</option>
+        <option value="name_asc">Name A→Z</option>
+      </select>
+      <button id="reset">Reset</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>#</th><th>Restaurant</th><th>City</th>
+          <th>Rating</th><th>Date</th><th>Platform</th>
+          <th>Status</th><th>Notes</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
